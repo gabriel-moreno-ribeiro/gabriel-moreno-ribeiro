@@ -1,13 +1,13 @@
 {
   "username": "gabriel-moreno-ribeiro",
-  "generated_at": "2026-11-28T20:13:04Z",
+  "generated_at": "2026-11-29T07:36:35Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 1483,
-  "active_days": 102,
-  "avg_per_active_day": 14.5,
+  "total_contributions": 1481,
+  "active_days": 101,
+  "avg_per_active_day": 14.7,
   "current_streak": {
     "length": 0,
     "start": null,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 5
+      "total": 3
     },
     {
       "month": "2025-12",
@@ -77,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 2
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 3
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
